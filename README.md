@@ -12,6 +12,7 @@ The goal is to understand what actually happens inside these algorithms, not jus
 |---|---|
 | [Linear Regression](./linear-regression/) | ✅ Done |
 | [Logistic Regression](./logistic-regression/) | ✅ Done |
+| [K-Nearest Neighbours](./k-nearest-neighbours/) | ✅ Done |
 
 ---
 
